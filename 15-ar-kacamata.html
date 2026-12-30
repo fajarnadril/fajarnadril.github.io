@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AR Kacamata | Muhamad Fajar</title>
+<style>
+:root{--ink:#1d1d1f;--muted:#6e6e73;--paper:#fff;--soft:#f5f5f7;--line:#e0e0e0;--blue:#0066cc;--radius:18px;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 "SF Pro Text",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;text-align:left;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,dl,figure{margin:0}h1,h2,h3,h4{font-weight:600;letter-spacing:-.035em;line-height:1.13}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}button{font:inherit}a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #0071e3;outline-offset:4px}
+.wrap{width:min(1120px,calc(100% - 80px));margin-inline:auto}.topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid #eee;backdrop-filter:blur(12px)}.navigation{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{color:var(--ink);font-weight:600;letter-spacing:-.025em;white-space:nowrap}.brand span{color:var(--muted);font-weight:400}.navlinks{display:flex;gap:24px;flex-wrap:wrap}.navlinks a{font-size:14px;color:var(--muted)}
+.hero{padding-top:66px}.category{font-weight:600;font-size:15px;color:var(--blue);margin-bottom:13px}h1{font-size:clamp(42px,6.3vw,76px);letter-spacing:-.055em}h2{font-size:clamp(32px,3.5vw,46px);margin-bottom:32px}h3{font-size:clamp(22px,2.4vw,27px);margin-bottom:13px}h4{font-size:22px;margin-bottom:10px}.lead{font-size:clamp(20px,2.4vw,27px);color:var(--muted);line-height:1.35;margin:16px 0 32px;max-width:850px}
+.hero-figure video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#151515;border-radius:var(--radius)}figcaption{font-size:14px;color:var(--muted);margin-top:9px}
+.metadata{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:32px 0 38px}dt,.eyebrow{font-size:14px;color:var(--muted);margin-bottom:7px}dd{margin:0;font-size:20px;font-weight:600;letter-spacing:-.02em}.section{border-top:1px solid var(--line);padding:58px 0}.subsection+.subsection{margin-top:36px}.body-copy{color:#515154;max-width:850px}.muted{color:var(--muted)}.primary{display:inline-block;margin-top:19px;background:var(--blue);color:white;border-radius:999px;padding:11px 19px;font-weight:600;font-size:15px}.primary:hover{background:#005bb6;text-decoration:none}
+.triple,.features,.tech-grid{display:grid;gap:16px}.triple,.tech-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.features{grid-template-columns:repeat(2,minmax(0,1fr))}.tile,.tech-grid>div{border-radius:var(--radius);padding:25px;background:var(--soft)}.tile p{color:#515154}.eyebrow{display:block}.role-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px;background:var(--soft);border-radius:var(--radius);padding:28px}.role-layout h3{font-size:21px;margin:0 0 8px}.large-value{font-size:24px;font-weight:600}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:36px}.gallery .wide{grid-column:1/-1}.image-open{display:block;width:100%;padding:0;border:0;position:relative;background:var(--soft);border-radius:var(--radius);overflow:hidden;cursor:zoom-in}.image-open img{display:block;width:100%;height:auto;object-fit:contain}.gallery figure:not(.wide) img{height:clamp(220px,36vw,390px);object-fit:contain}.expand{display:grid;place-items:center;position:absolute;right:13px;bottom:13px;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.94);color:var(--ink);font-size:23px}.media-error{font-size:14px;color:#a12626;margin-top:8px}
+.tech-grid dd{font-size:18px}.credit-list>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:22px;border-bottom:1px solid var(--line);padding:15px 0}.credit-list dt{margin:0;color:var(--ink)}.credit-list dd{font-size:17px;color:var(--muted);font-weight:400}.project-nav{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:32px 0;border-top:1px solid var(--line)}.project-nav span{display:block;font-size:14px;color:var(--muted);margin-bottom:7px}.project-nav strong{font-size:20px;font-weight:600}.project-nav [aria-disabled=true]{color:var(--muted)}.footer{border-top:1px solid var(--line);padding:24px 0 36px;display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:14px}
+dialog{border:0;padding:0;background:transparent;max-width:min(1120px,95vw);max-height:95vh}dialog::backdrop{background:rgba(0,0,0,.82)}.dialog-inner{display:grid;gap:10px;justify-items:end}.dialog-inner img{max-height:83vh;max-width:100%;object-fit:contain;border-radius:8px}.close{border:0;padding:10px 17px;border-radius:999px;background:white;color:var(--ink);cursor:pointer}
+@media(max-width:760px){.wrap{width:calc(100% - 42px)}.navigation{padding:13px 0;display:block}.navlinks{margin-top:10px;gap:14px}.hero{padding-top:44px}.metadata{grid-template-columns:1fr 1fr}.section{padding:44px 0}.triple,.tech-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.role-layout{grid-template-columns:1fr;gap:20px}.gallery{gap:15px}.tile,.tech-grid>div{padding:18px}.gallery figure:not(.wide) img{height:auto}}
+@media(max-width:460px){.triple,.features,.gallery{grid-template-columns:1fr}.gallery .wide{grid-column:auto}.project-nav strong{font-size:17px}.tech-grid{gap:10px}.tech-grid>div{padding:14px}.tech-grid dd{font-size:16px}.credit-list>div{grid-template-columns:1fr;gap:4px}.brand{font-size:16px}.navlinks{gap:10px}.navlinks a{font-size:13px}.metadata dd{font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Standalone project navigation and PRD hierarchy */
+.topbar{position:static;backdrop-filter:none;background:var(--paper);border:0}
+.navigation{min-height:0;padding-top:28px}
+.navigation .count{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.hero{padding-top:48px}
+.highlights{margin:0;border-top:1px solid var(--line)}
+.highlights>div{display:grid;grid-template-columns:minmax(150px,1fr) minmax(0,3fr);gap:16px;border-bottom:1px solid var(--line);padding:13px 0}
+.highlights dt{margin:0;font-size:15px;color:var(--ink)}
+.highlights dd{font-size:15px;font-weight:400;color:var(--muted)}
+.project-nav>div:last-child{text-align:right}
+.footer{font-size:14px}
+@media(max-width:760px){.navigation{display:flex;justify-content:space-between;align-items:center;padding-top:22px}.hero{padding-top:30px}.triple{grid-template-columns:1fr}}
+@media(max-width:460px){.highlights>div{grid-template-columns:1fr;gap:3px}}
+
+
+.hero-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:22px;align-items:start}
+.hero-figure img{display:block;width:100%;height:auto;object-fit:contain;border-radius:var(--radius)}
+.hero-figure video.portrait{aspect-ratio:202/360;max-width:100%;height:auto}
+.gallery figure:not(.wide) img{height:auto;max-height:520px;object-fit:contain}
+.gallery figure.single{max-width:480px}
+.gallery figure.single .image-open img{max-height:none}
+.project-nav>a:last-child{text-align:right}
+@media(max-width:650px){.hero-pair{grid-template-columns:1fr;gap:20px}.hero-pair .portrait-figure{width:min(220px,70%)}}
+
+.portrait-still{max-width:450px}
+.gallery .single{grid-column:1/-1;max-width:800px}
+
+.hero-figure.solo-portrait{max-width:420px}
+.hero-figure.solo-square{max-width:720px}
+.gallery .wide img{height:auto}
+.gallery-note{color:var(--muted);margin-bottom:32px;font-size:15px}
+.role-layout p.muted{line-height:1.6}
+
+@media (min-width: 1024px) {
+  .hero-figure { width: 50%; }
+  .hero-figure.portrait-still { max-width: 225px; }
+  .hero-figure.solo-portrait { max-width: 210px; }
+  .hero-figure.solo-square { max-width: 360px; }
+
+  .hero-pair {
+    width: calc(50% + 11px);
+    grid-template-columns: minmax(0, 1fr) 130px;
+  }
+  .hero-pair .hero-figure { width: 100%; }
+}
+#showcase .eyewear-showcase{grid-template-columns:minmax(0,.66fr) minmax(0,1fr);align-items:stretch}
+.showcase-photos{display:grid;gap:16px;min-width:0}
+.eyewear-showcase .showcase-video{display:grid;grid-template-rows:minmax(0,1fr) auto;min-width:0}
+.showcase-video-frame{position:relative;overflow:hidden;border-radius:12px;background:#151515}
+.showcase-video-frame video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:650px){
+  #showcase .eyewear-showcase{grid-template-columns:1fr}
+  .showcase-video-frame{aspect-ratio:9/16;width:min(100%,280px)}
+}
+.hero .hero-demo{width:min(100%,130px)}
+@media(min-width:1024px){.hero .hero-demo{width:65px}}
+@media(max-width:650px){.hero .hero-demo{width:min(110px,35%)}}
+</style>
+<script src="theme.js"></script>
+<link rel="stylesheet" href="theme.css">
+</head>
+<body id="top">
+<header class="topbar"><nav class="wrap navigation" aria-label="Project navigation"><a href="index.html">← All Projects</a><span class="count">15 / 26</span><div class="theme-switch" role="group" aria-label="Color mode">
+  <button type="button" data-color-mode="light" aria-pressed="false" aria-label="Light mode" title="Light mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg></button>
+  <button type="button" data-color-mode="dark" aria-pressed="true" aria-label="Dark mode" title="Dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 15.3a8.7 8.7 0 0 1-12.1-12.1 8.9 8.9 0 1 0 12.1 12.1Z"/></svg></button>
+</div>
+</nav></header>
+<main class="wrap">
+<header class="hero"><p class="category">Augmented Reality</p><h1>AR Kacamata.</h1><p class="lead">A virtual eyewear try-on experience.</p>
+<figure class="hero-figure hero-demo"><video controls playsinline muted preload="metadata" style="aspect-ratio:720/1280" width="720" height="1280" poster="media/15-ar-kacamata/15-ar-kacamata-poster-23s.jpg" src="media/15-ar-kacamata/15-ar-kacamata-demo-01.mp4" aria-label="Portrait eyewear try-on demonstration"></video><figcaption>Portrait eyewear try-on demonstration · 52 seconds</figcaption><p class="media-error" hidden role="status">The project video is unavailable.</p></figure>
+<dl class="metadata"><div><dt>My Role</dt><dd>TBD</dd></div><div><dt>Development Time</dt><dd>X days</dd></div><div><dt>Platform</dt><dd>AR; device TBD</dd></div><div><dt>Year</dt><dd>TBD</dd></div></dl></header>
+<section class="section" id="overview"><h2>Project Overview.</h2>
+<div class="subsection"><h3>Project Highlights</h3><dl class="highlights"><div><dt>Awards &amp; Recognition</dt><dd>TBD</dd></div><div><dt>Research &amp; Publications</dt><dd>TBD</dd></div><div><dt>Media Coverage</dt><dd>TBD</dd></div></dl></div>
+<div class="subsection"><h3>Description</h3><p class="body-copy">AR Kacamata is an augmented-reality application for matching eyewear to a user&#x27;s face. It combines 3D visualization and product information with face-related recognition functionality.</p></div>
+<div class="subsection"><h3>Challenge, Solution &amp; Impact</h3><div class="triple"><article class="tile"><span class="eyebrow">Challenge</span><h4>Eyewear visualization</h4><p>Help users visualize how eyewear matches their face.</p></article><article class="tile"><span class="eyebrow">Solution</span><h4>Virtual eyewear try-on</h4><p>3D eyewear visualization combines product information with face-related recognition functionality.</p></article><article class="tile"><span class="eyebrow">Impact</span><h4>TBD</h4><p>Measured outcomes and user feedback are yet to be confirmed.</p></article></div></div></section>
+<section class="section" id="contributions"><h2>My Role &amp; Contributions.</h2><div class="role-layout"><div><p class="eyebrow">My Role</p><p class="large-value">TBD</p></div><div><h3>Personal Contributions</h3><p class="muted">TBD</p></div></div></section>
+<section class="section" id="showcase"><h2>Product Showcase.</h2><div class="gallery eyewear-showcase">
+<figure class="showcase-video"><div class="showcase-video-frame"><video controls playsinline muted preload="none" style="aspect-ratio:720/1280" width="720" height="1280" poster="media/15-ar-kacamata/15-ar-kacamata-poster-23s.jpg" src="media/15-ar-kacamata/15-ar-kacamata-demo-01.mp4" aria-label="Portrait eyewear try-on demonstration"></video></div><figcaption>Portrait eyewear try-on demonstration · 52 seconds</figcaption><p class="media-error" hidden role="status">The project video is unavailable.</p></figure>
+<div class="showcase-photos">
+<figure><button class="image-open" type="button" aria-label="Enlarge AR eyewear supporting visual"><img src="media/15-ar-kacamata/15-ar-kacamata-thumbnail.png" width="799" height="421" alt="AR eyewear supporting visual" loading="lazy"><span class="expand" aria-hidden="true">⤢</span></button><figcaption>AR eyewear supporting visual</figcaption><p class="media-error" hidden role="status">The project image is unavailable.</p></figure>
+<figure><button class="image-open" type="button" aria-label="Enlarge Additional eyewear project visual"><img src="media/15-ar-kacamata/15-ar-kacamata-gallery-02.png" width="799" height="421" alt="Additional eyewear project visual" loading="lazy"><span class="expand" aria-hidden="true">⤢</span></button><figcaption>Additional eyewear project visual</figcaption><p class="media-error" hidden role="status">The project image is unavailable.</p></figure>
+</div>
+</div><div class="subsection"><h3>Key Features</h3><div class="features"><article class="tile"><h4>3D Visualization</h4><p>Three-dimensional eyewear visualization.</p></article><article class="tile"><h4>Product Information</h4><p>Contextual information about eyewear products.</p></article><article class="tile"><h4>Face Recognition</h4><p>Face-related recognition functionality is listed; exact tracking or identity implementation TBD.</p></article></div></div></section>
+<section class="section" id="technology"><h2>Technology Stack.</h2><dl class="tech-grid"><div><dt>Interaction / Approach</dt><dd>Augmented reality / face recognition as described in catalog; algorithm and hardware TBD.</dd></div><div><dt>Game Engine / Framework</dt><dd>TBD</dd></div><div><dt>Programming Language</dt><dd>TBD</dd></div><div><dt>Target Platform</dt><dd>AR; device TBD</dd></div><div><dt>SDK / Libraries</dt><dd>TBD</dd></div><div><dt>Development Tools</dt><dd>TBD</dd></div></dl></section>
+<section class="section" id="credits"><h2>Credits &amp; Acknowledgements.</h2><dl class="credit-list"><div><dt>Organization</dt><dd>TBD</dd></div><div><dt>Team &amp; Collaborators</dt><dd>TBD</dd></div><div><dt>Third-party Assets &amp; Licenses</dt><dd>TBD</dd></div><div><dt>Additional Notes</dt><dd>TBD</dd></div></dl></section>
+<nav class="project-nav" aria-label="Browse projects"><a href="14-kooka-invest-with-kelvin.html"><span>← Previous Project</span><strong>Kooka Invest with Kelvin</strong></a><a href="16-shevia-fire.html"><span>Next Project →</span><strong>Shevia Fire</strong></a></nav>
+<footer class="footer"><a href="index.html">All Projects</a><a href="#top">Back to top ↑</a></footer></main>
+<dialog id="image-dialog" aria-label="Enlarged project image"><div class="dialog-inner"><button class="close" type="button">Close</button><img id="expanded-image" alt=""></div></dialog>
+<script>
+(()=>{const dialog=document.querySelector('#image-dialog'), expanded=document.querySelector('#expanded-image');let trigger=null;document.querySelectorAll('.image-open').forEach(button=>button.addEventListener('click',()=>{const img=button.querySelector('img');if(!img.naturalWidth)return;trigger=button;expanded.src=img.src;expanded.alt=img.alt;dialog.showModal()}));dialog.querySelector('.close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});dialog.addEventListener('close',()=>{expanded.removeAttribute('src');trigger?.focus()});document.querySelectorAll('figure img,figure video').forEach(media=>{let figure=media.closest('figure');const fail=()=>{figure.querySelector('.media-error').hidden=false;const button=figure.querySelector('.image-open');if(button)button.disabled=true};media.addEventListener('error',fail);if(media.tagName==='IMG'&&media.complete&&!media.naturalWidth)fail();if(media.tagName==='VIDEO'&&media.error)fail()})})();
+
+</script>
+</body></html>

@@ -70,6 +70,7 @@ dialog{border:0;padding:0;background:transparent;max-width:min(1120px,95vw);max-
   <p class="category">Game Development</p>
   <h1>Legend of Southcoast.</h1>
   <p class="lead">TBD</p>
+<figure class="hero-figure"><button class="image-open" type="button" aria-label="Enlarge Legend of Southcoast gameplay preview"><img src="media/27-legend-of-southcoast/preview-02.gif" alt="Legend of Southcoast gameplay preview" loading="eager"><span class="expand" aria-hidden="true">⤢</span></button><figcaption>Legend of Southcoast gameplay preview</figcaption><p class="media-error" hidden role="status">The project image is unavailable.</p></figure>
   <dl class="metadata">
     <div><dt>My Role</dt><dd>TBD</dd></div>
     <div><dt>Development Time</dt><dd>TBD</dd></div>
@@ -79,7 +80,25 @@ dialog{border:0;padding:0;background:transparent;max-width:min(1120px,95vw);max-
 </header>
 <section class="section" id="overview"><h2>Project Overview.</h2><p class="muted">TBD</p></section>
 <section class="section" id="contributions"><h2>My Role &amp; Contributions.</h2><p class="muted">TBD</p></section>
-<section class="section" id="showcase"><h2>Product Showcase.</h2><p class="muted">TBD</p></section>
+<section class="section" id="showcase"><h2>Product Showcase.</h2><div class="gallery">
+<figure><button class="image-open" type="button" aria-label="Enlarge Legend of Southcoast screenshot 1"><img src="media/27-legend-of-southcoast/screenshot-01.png" alt="Legend of Southcoast screenshot 1" loading="lazy"><span class="expand" aria-hidden="true">⤢</span></button><figcaption>Legend of Southcoast screenshot 1</figcaption><p class="media-error" hidden role="status">The project image is unavailable.</p></figure>
+<figure><button class="image-open" type="button" aria-label="Enlarge Legend of Southcoast screenshot 2"><img src="media/27-legend-of-southcoast/screenshot-02.png" alt="Legend of Southcoast screenshot 2" loading="lazy"><span class="expand" aria-hidden="true">⤢</span></button><figcaption>Legend of Southcoast screenshot 2</figcaption><p class="media-error" hidden role="status">The project image is unavailable.</p></figure>
+<figure><button class="image-open" type="button" aria-label="Enlarge Legend of Southcoast screenshot 3"><img src="media/27-legend-of-southcoast/screenshot-03.png" alt="Legend of Southcoast screenshot 3" loading="lazy"><span class="expand" aria-hidden="true">⤢</span></button><figcaption>Legend of Southcoast screenshot 3</figcaption><p class="media-error" hidden role="status">The project image is unavailable.</p></figure>
+<figure>
+  <template>
+    <iframe src="https://www.youtube.com/embed/svnGccewu14" title="Legend of Southcoast gameplay video" loading="lazy"
+      width="560" height="315" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:12px"
+      allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </template>
+  <script>
+    if (location.protocol === 'http:' || location.protocol === 'https:') {
+      const template = document.currentScript.previousElementSibling;
+      template.replaceWith(template.content);
+    }
+  </script>
+  <figcaption><a href="https://www.youtube.com/watch?v=svnGccewu14" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></figcaption>
+</figure>
+</div></section>
 <section class="section" id="technology"><h2>Technology Stack.</h2><p class="muted">TBD</p></section>
 <section class="section" id="credits"><h2>Credits &amp; Acknowledgements.</h2><p class="muted">TBD</p></section>
 <nav class="project-nav" aria-label="Browse projects">
@@ -88,5 +107,10 @@ dialog{border:0;padding:0;background:transparent;max-width:min(1120px,95vw);max-
 </nav>
 <footer class="footer"><a href="index.html">All Projects</a><a href="#top">Back to top ↑</a></footer>
 </main>
+<dialog id="image-dialog" aria-label="Enlarged project image"><div class="dialog-inner"><button class="close" type="button">Close</button><img id="expanded-image" alt=""></div></dialog>
+<script>
+(()=>{const dialog=document.querySelector('#image-dialog'), expanded=document.querySelector('#expanded-image');let trigger=null;document.querySelectorAll('.image-open').forEach(button=>button.addEventListener('click',()=>{const img=button.querySelector('img');if(!img.naturalWidth)return;trigger=button;expanded.src=img.src;expanded.alt=img.alt;dialog.showModal()}));dialog.querySelector('.close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});dialog.addEventListener('close',()=>{expanded.removeAttribute('src');trigger?.focus()});document.querySelectorAll('figure img,figure video').forEach(media=>{let figure=media.closest('figure');const fail=()=>{figure.querySelector('.media-error').hidden=false;const button=figure.querySelector('.image-open');if(button)button.disabled=true};media.addEventListener('error',fail);if(media.tagName==='IMG'&&media.complete&&!media.naturalWidth)fail();if(media.tagName==='VIDEO'&&media.error)fail()})})();
+
+</script>
 </body>
 </html>
